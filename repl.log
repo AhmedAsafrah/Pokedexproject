@@ -1,0 +1,8 @@
+
+> pokedexproject@1.0.0 dev
+> node ./node_modules/typescript/bin/tsc && node dist/main.js
+
+> Throwing a Pokeball at squirtle...
+Congratulations! You caught squirtle!
+> Failed to fetch pokemon: Not Found
+> Closing the Pokedex... Goodbye!
